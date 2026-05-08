@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dagnachew Mamo | Full-Stack Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="nav-logo">Dagnachew<span>.</span></a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="grid-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-greeting">👋 Hello, I'm</p>
+        <h1 class="hero-name">Dagnachew Mamo</h1>
+        <div class="hero-role">
+          <span class="role-prefix">I'm a </span>
+          <span class="typed-text" id="typedText"></span>
+          <span class="cursor">|</span>
+        </div>
+        <p class="hero-desc">
+          A passionate 3rd-year IT student and self-employed full-stack
+          developer based in Bahir Dar, Ethiopia. I love building real-world web
+          applications and turning ideas into clean, functional products.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Hire Me</a>
+        </div>
+        <div class="hero-socials">
+          <a
+            href="https://github.com/dagne55/"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a
+            href="https://linkedin.com/in/dagnachew-mamo-67581a3a1"
+            target="_blank"
+            rel="noopener"
+            aria-label="LinkedIn"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+          <a
+            href="https://dagnachew.netlify.app"
+            target="_blank"
+            rel="noopener"
+            aria-label="Portfolio"
+            ><i class="fas fa-globe"></i
+          ></a>
+          <a href="mailto:mamodagne872@gmail.com" aria-label="Email"
+            ><i class="fas fa-envelope"></i
+          ></a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="image-ring">
+          <div class="image-placeholder">
+            <img src="images/Portfolio .png" alt="Dagnachew Mamo" />
+          </div>
+        </div>
+        <div class="floating-badge badge-1">
+          <i class="fas fa-code"></i> Clean Code
+        </div>
+        <div class="floating-badge badge-2">
+          <i class="fas fa-graduation-cap"></i> IT Student
+        </div>
+        <div class="floating-badge badge-3">
+          <i class="fas fa-rocket"></i> Self-Employed
+        </div>
+      </div>
+      <a href="#about" class="scroll-down" aria-label="Scroll down">
+        <i class="fas fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Who I Am</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="about-grid">
+          <div class="about-image-wrap">
+            <div class="about-img-box">
+              <div class="about-img-placeholder">
+                <img src="images/Portfolio .png" alt="Dagnachew Mamo" />
+              </div>
+              <div class="about-img-decoration"></div>
+            </div>
+            <div class="about-stats">
+              <div class="stat-item">
+                <div class="stat-value">
+                  3<span class="stat-suffix">rd</span>
+                </div>
+                <p>Year Student</p>
+              </div>
+              <div class="stat-item">
+                <div class="stat-value">
+                  5<span class="stat-suffix">+</span>
+                </div>
+                <p>Projects</p>
+              </div>
+              <div class="stat-item">
+                <div class="stat-value">
+                  9<span class="stat-suffix">+</span>
+                </div>
+                <p>Technologies</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-content">
+            <h3>Full-Stack Developer & IT Student</h3>
+            <p>
+              I'm a 3rd-year Information Technology student at Bahir Dar
+              University with a deep passion for web development. Currently
+              working as a self-employed developer, I build full-stack web
+              applications, bots, and mobile-friendly projects.
+            </p>
+            <p>
+              I enjoy solving real-world problems through code — from school
+              management systems to Telegram bots. I'm always learning, always
+              building, and always looking for the next challenge.
+            </p>
+            <div class="about-info">
+              <div class="info-item"><span>Name:</span> Dagnachew Mamo</div>
+              <div class="info-item">
+                <span>Location:</span> Bahir Dar, Ethiopia
+              </div>
+              <div class="info-item">
+                <span>Email:</span> mamodagne872@gmail.com
+              </div>
+              <div class="info-item"><span>Phone:</span> +251 906 408 642</div>
+              <div class="info-item">
+                <span>Status:</span> <em class="available">Open to work</em>
+              </div>
+              <div class="info-item">
+                <span>Website:</span>
+                <a
+                  href="https://dagnachew.netlify.app"
+                  target="_blank"
+                  style="color: var(--primary)"
+                  >dagnachew.netlify.app</a
+                >
+              </div>
+            </div>
+            <a
+              href="https://github.com/dagne55/"
+              target="_blank"
+              class="btn btn-primary"
+            >
+              <i class="fab fa-github"></i> View GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">What I Know</span>
+          <h2 class="section-title">My Skills</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="skills-tabs">
+          <button class="tab-btn active" data-tab="technical">Technical</button>
+          <button class="tab-btn" data-tab="tools">Tools & Tech</button>
+          <button class="tab-btn" data-tab="soft">Soft Skills</button>
+        </div>
+
+        <!-- Technical -->
+        <div class="tab-content active" id="technical">
+          <div class="skills-grid">
+            <div class="skill-card">
+              <div class="skill-icon"><i class="fab fa-html5"></i></div>
+              <div class="skill-info">
+                <div class="skill-top">
+                  <span>HTML5</span><span class="skill-pct">90%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 90%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon css"><i class="fab fa-css3-alt"></i></div>
+              <div class="skill-info">
+                <div class="skill-top">
+                  <span>CSS3</span><span class="skill-pct">85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 85%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon js"><i class="fab fa-js-square"></i></div>
+              <div class="skill-info">
+                <div class="skill-top">
+                  <span>JavaScript</span><span class="skill-pct">80%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 80%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon react"><i class="fab fa-react"></i></div>
+              <div class="skill-info">
+                <div class="skill-top">
+                  <span>React.js</span><span class="skill-pct">75%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 75%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon node"><i class="fab fa-node-js"></i></div>
+              <div class="skill-info">
+                <div class="skill-top">
+                  <span>Node.js / Express</span
+                  ><span class="skill-pct">75%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 75%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon php"><i class="fab fa-php"></i></div>
+              <div class="skill-info">
+                <div class="skill-top">
+                  <span>PHP</span><span class="skill-pct">70%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 70%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon java"><i class="fab fa-java"></i></div>
+              <div class="skill-info">
+                <div class="skill-top">
+                  <span>Java</span><span class="skill-pct">65%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 65%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon flutter">
+                <i class="fas fa-mobile-alt"></i>
+              </div>
+              <div class="skill-info">
+                <div class="skill-top">
+                  <span>Flutter</span><span class="skill-pct">60%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 60%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-icon db"><i class="fas fa-database"></i></div>
+              <div class="skill-info">
+                <div class="skill-top">
+                  <span>MySQL</span><span class="skill-pct">75%</span>
+                </div>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="--w: 75%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="tab-content" id="tools">
+          <div class="tools-grid">
+            <div class="tool-badge">
+              <i class="fab fa-git-alt"></i> Git & GitHub
+            </div>
+            <div class="tool-badge"><i class="fas fa-code"></i> VS Code</div>
+            <div class="tool-badge"><i class="fas fa-server"></i> XAMPP</div>
+            <div class="tool-badge"><i class="fab fa-npm"></i> NPM</div>
+            <div class="tool-badge"><i class="fas fa-database"></i> MySQL</div>
+            <div class="tool-badge"><i class="fab fa-react"></i> React</div>
+            <div class="tool-badge">
+              <i class="fab fa-node-js"></i> Express.js
+            </div>
+            <div class="tool-badge">
+              <i class="fas fa-mobile-alt"></i> Flutter
+            </div>
+            <div class="tool-badge"><i class="fab fa-php"></i> PHP</div>
+            <div class="tool-badge">
+              <i class="fas fa-robot"></i> Telegram Bot API
+            </div>
+            <div class="tool-badge"><i class="fas fa-globe"></i> Netlify</div>
+            <div class="tool-badge">
+              <i class="fab fa-html5"></i> HTML / CSS / JS
+            </div>
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="tab-content" id="soft">
+          <div class="soft-grid">
+            <div class="soft-card">
+              <i class="fas fa-lightbulb"></i>
+              <h4>Problem Solving</h4>
+              <p>
+                I enjoy breaking down complex problems and finding clean,
+                efficient solutions through code.
+              </p>
+            </div>
+            <div class="soft-card">
+              <i class="fas fa-sync-alt"></i>
+              <h4>Fast Learner</h4>
+              <p>
+                I pick up new technologies quickly and adapt to different
+                project requirements with ease.
+              </p>
+            </div>
+            <div class="soft-card">
+              <i class="fas fa-paint-brush"></i>
+              <h4>Creativity</h4>
+              <p>
+                I bring creative thinking to UI design and feature development
+                to make products stand out.
+              </p>
+            </div>
+            <div class="soft-card">
+              <i class="fas fa-clock"></i>
+              <h4>Self-Discipline</h4>
+              <p>
+                As a self-employed developer, I manage my own time and
+                consistently deliver quality work.
+              </p>
+            </div>
+            <div class="soft-card">
+              <i class="fas fa-comments"></i>
+              <h4>Communication</h4>
+              <p>
+                Clear communicator who can explain technical concepts to both
+                technical and non-technical audiences.
+              </p>
+            </div>
+            <div class="soft-card">
+              <i class="fas fa-fire"></i>
+              <h4>Passion</h4>
+              <p>
+                Genuinely passionate about web development — I build projects
+                for fun, not just for work.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">What I've Built</span>
+          <h2 class="section-title">My Projects</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="filter-btns">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web App</button>
+          <button class="filter-btn" data-filter="bot">Bot</button>
+          <button class="filter-btn" data-filter="game">Game</button>
+        </div>
+        <div class="projects-grid" id="projectsGrid">
+          <!-- School Management System -->
+          <div class="project-card" data-category="web">
+            <div class="project-img">
+              <div class="project-img-placeholder">
+                <i class="fas fa-school"></i>
+              </div>
+              <div class="project-overlay">
+                <a
+                  href="https://github.com/dagne55/"
+                  target="_blank"
+                  class="project-link"
+                  ><i class="fab fa-github"></i
+                ></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>PHP</span
+                ><span>MySQL</span><span>XAMPP</span>
+              </div>
+              <h3>School Management System</h3>
+              <p>
+                A full-featured web application for managing students, teachers,
+                grades, attendance, and schedules — built for real school
+                administration use.
+              </p>
+            </div>
+          </div>
+
+          <!-- Telegram Bot -->
+          <div class="project-card" data-category="bot">
+            <div class="project-img">
+              <div class="project-img-placeholder purple">
+                <i class="fab fa-telegram"></i>
+              </div>
+              <div class="project-overlay">
+                <a
+                  href="https://github.com/dagne55/"
+                  target="_blank"
+                  class="project-link"
+                  ><i class="fab fa-github"></i
+                ></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Node.js</span><span>Telegram API</span
+                ><span>JavaScript</span>
+              </div>
+              <h3>Telegram Bot</h3>
+              <p>
+                A smart Telegram bot that automates tasks, responds to user
+                commands, and delivers useful information — built with Node.js
+                and the Telegram Bot API.
+              </p>
+            </div>
+          </div>
+
+          <!-- Personal Portfolio -->
+          <div class="project-card" data-category="web">
+            <div class="project-img">
+              <div class="project-img-placeholder teal">
+                <i class="fas fa-user-circle"></i>
+              </div>
+              <div class="project-overlay">
+                <a
+                  href="https://dagnachew.netlify.app"
+                  target="_blank"
+                  class="project-link"
+                  ><i class="fas fa-external-link-alt"></i
+                ></a>
+                <a
+                  href="https://github.com/dagne55/"
+                  target="_blank"
+                  class="project-link"
+                  ><i class="fab fa-github"></i
+                ></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span
+                ><span>Netlify</span>
+              </div>
+              <h3>Personal Portfolio</h3>
+              <p>
+                My personal portfolio website showcasing my projects, skills,
+                and contact information — deployed live on Netlify.
+              </p>
+            </div>
+          </div>
+
+          <!-- Todo List -->
+          <div class="project-card" data-category="web">
+            <div class="project-img">
+              <div class="project-img-placeholder green">
+                <i class="fas fa-tasks"></i>
+              </div>
+              <div class="project-overlay">
+                <a
+                  href="https://github.com/dagne55/"
+                  target="_blank"
+                  class="project-link"
+                  ><i class="fab fa-github"></i
+                ></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span
+                ><span>React</span>
+              </div>
+              <h3>Todo List App</h3>
+              <p>
+                A clean and responsive task management app with add, edit,
+                delete, and mark-complete features. Built with React for a
+                smooth user experience.
+              </p>
+            </div>
+          </div>
+
+          <!-- Snake Game -->
+          <div class="project-card" data-category="game">
+            <div class="project-img">
+              <div class="project-img-placeholder orange">
+                <i class="fas fa-gamepad"></i>
+              </div>
+              <div class="project-overlay">
+                <a
+                  href="https://github.com/dagne55/"
+                  target="_blank"
+                  class="project-link"
+                  ><i class="fab fa-github"></i
+                ></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span
+                ><span>Canvas</span>
+              </div>
+              <h3>Snake Game</h3>
+              <p>
+                A classic Snake game built with pure JavaScript and HTML Canvas
+                — featuring score tracking, speed increase, and game-over
+                detection.
+              </p>
+            </div>
+          </div>
+
+          <!-- E-Commerce / React Project -->
+          <div class="project-card" data-category="web">
+            <div class="project-img">
+              <div class="project-img-placeholder pink">
+                <i class="fas fa-shopping-bag"></i>
+              </div>
+              <div class="project-overlay">
+                <a
+                  href="https://github.com/dagne55/"
+                  target="_blank"
+                  class="project-link"
+                  ><i class="fab fa-github"></i
+                ></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>React</span><span>Node.js</span><span>Express</span
+                ><span>MySQL</span>
+              </div>
+              <h3>Full-Stack Web App</h3>
+              <p>
+                A full-stack web application with React frontend,
+                Node.js/Express backend, and MySQL database — featuring user
+                authentication and CRUD operations.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">My Journey</span>
+          <h2 class="section-title">Experience & Education</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-date"
+                ><i class="fas fa-calendar-alt"></i> 2024 – Present</span
+              >
+              <h3>Self-Employed Full-Stack Developer</h3>
+              <h4>Freelance · Bahir Dar, Ethiopia</h4>
+              <p>
+                Building and delivering full-stack web applications, bots, and
+                software projects independently. Managing client requirements,
+                design, development, and deployment end-to-end.
+              </p>
+              <div class="timeline-tags">
+                <span>React</span><span>Node.js</span><span>PHP</span
+                ><span>MySQL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-date"
+                ><i class="fas fa-calendar-alt"></i> 2022 – Present</span
+              >
+              <h3>B.Sc. Information Technology</h3>
+              <h4>Bahir Dar University · Bahir Dar, Ethiopia</h4>
+              <p>
+                Currently in my 3rd year studying Information Technology.
+                Gaining strong foundations in software engineering, databases,
+                networking, and web development. Building real projects
+                alongside my studies.
+              </p>
+              <div class="timeline-tags">
+                <span>Software Engineering</span><span>Databases</span
+                ><span>Networking</span><span>Web Dev</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-date"
+                ><i class="fas fa-calendar-alt"></i> 2023 – 2024</span
+              >
+              <h3>Personal Projects & Self-Learning</h3>
+              <h4>Independent · Online</h4>
+              <p>
+                Dedicated time to building personal projects including a School
+                Management System, Telegram Bot, Snake Game, and Todo App.
+                Learned React, Node.js, Express, and Flutter through hands-on
+                practice.
+              </p>
+              <div class="timeline-tags">
+                <span>React</span><span>Node.js</span><span>Flutter</span
+                ><span>Telegram API</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Contact Me</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Let's work together</h3>
+            <p>
+              Have a project in mind or want to collaborate? I'm open to
+              freelance work, internships, and exciting opportunities. Drop me a
+              message — I'll get back to you within 24 hours.
+            </p>
+            <div class="contact-items">
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <strong>Email</strong><span>mamodagne872@gmail.com</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                <div><strong>Phone</strong><span>+251 906 408 642</span></div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div>
+                  <strong>Location</strong><span>Bahir Dar, Ethiopia</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-globe"></i></div>
+                <div>
+                  <strong>Website</strong
+                  ><span
+                    ><a
+                      href="https://dagnachew.netlify.app"
+                      target="_blank"
+                      style="color: var(--primary)"
+                      >dagnachew.netlify.app</a
+                    ></span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="contact-socials">
+              <a
+                href="https://github.com/dagne55/"
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a
+                href="https://linkedin.com/in/dagnachew-mamo-67581a3a1"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a
+                href="https://dagnachew.netlify.app"
+                target="_blank"
+                rel="noopener"
+                aria-label="Portfolio"
+                ><i class="fas fa-globe"></i
+              ></a>
+              <a href="mailto:mamodagne872@gmail.com" aria-label="Email"
+                ><i class="fas fa-envelope"></i
+              ></a>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="John Doe"
+                  required
+                />
+                <span class="form-error" id="nameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="john@example.com"
+                  required
+                />
+                <span class="form-error" id="emailError"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Project Inquiry"
+                required
+              />
+              <span class="form-error" id="subjectError"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Tell me about your project..."
+                required
+              ></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Message sent! I'll get back to
+              you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <a href="#home" class="footer-logo">Dagnachew<span>.</span></a>
+          <p>Building real-world solutions, one line of code at a time.</p>
+          <div class="footer-socials">
+            <a href="https://github.com/dagne55/" target="_blank" rel="noopener"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a
+              href="https://linkedin.com/in/dagnachew-mamo-67581a3a1"
+              target="_blank"
+              rel="noopener"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a
+              href="https://dagnachew.netlify.app"
+              target="_blank"
+              rel="noopener"
+              ><i class="fas fa-globe"></i
+            ></a>
+            <a href="mailto:mamodagne872@gmail.com"
+              ><i class="fas fa-envelope"></i
+            ></a>
+          </div>
+        </div>
+        <div class="footer-nav">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            © 2026 Dagnachew Mamo. Crafted with <i class="fas fa-heart"></i> in
+            Bahir Dar, Ethiopia.
+          </p>
+          <a href="#home" class="back-to-top" id="backToTop"
+            ><i class="fas fa-arrow-up"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+  </body>
+</html>

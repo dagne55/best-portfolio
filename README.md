@@ -2,7 +2,7 @@
 
 A professional personal portfolio website built with pure **HTML**, **CSS**, and **JavaScript**.
 
-🌐 **Live Demo:** [dagnachew.netlify.app](https://dagnachew.netlify.app)
+🌐 **Live Demo:** https://dagne55.github.io/best-portfolio/index.html
 
 ---
 

@@ -166,6 +166,113 @@ input, textarea { font-family: inherit; }
 .hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
 .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
+/* ── Graduation Announcement Banner ────────────────────────── */
+.grad-banner {
+  position: fixed;
+  top: 65px;
+  left: 0; right: 0;
+  z-index: 999;
+  background: linear-gradient(90deg, #1a1200, #2a1f00, #1a1200);
+  border-bottom: 2px solid var(--primary);
+  padding: 10px 24px;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.grad-banner.hidden {
+  transform: translateY(-110%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.grad-banner-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.grad-banner-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  animation: float 3s ease-in-out infinite;
+}
+
+.grad-banner-text {
+  flex: 1;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.grad-banner-text strong {
+  color: var(--primary);
+  font-size: 0.95rem;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.grad-banner-text span {
+  color: #ccc;
+}
+
+.grad-banner-close {
+  flex-shrink: 0;
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  border: 1px solid rgba(245,197,24,0.3);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.grad-banner-close:hover {
+  background: var(--primary);
+  color: #000;
+  border-color: var(--primary);
+}
+
+/* ── Graduation Timeline Card ───────────────────────────────── */
+.timeline-dot--grad {
+  background: var(--primary);
+  box-shadow: 0 0 0 4px rgba(245,197,24,0.25), 0 0 16px rgba(245,197,24,0.4);
+  width: 18px; height: 18px;
+}
+
+.timeline-card--grad {
+  border-color: var(--primary) !important;
+  background: linear-gradient(135deg, #1a1400, #1f1800) !important;
+  box-shadow: 0 0 24px rgba(245,197,24,0.15);
+  position: relative;
+  overflow: hidden;
+}
+
+.timeline-card--grad::before {
+  content: '🎓';
+  position: absolute;
+  top: -10px; right: -10px;
+  font-size: 5rem;
+  opacity: 0.06;
+  pointer-events: none;
+}
+
+.timeline-card--grad h3 {
+  color: var(--primary) !important;
+  font-size: 1.1rem;
+}
+
+.timeline-date--grad {
+  background: rgba(245,197,24,0.15) !important;
+  border-color: var(--primary) !important;
+  color: var(--primary) !important;
+  font-size: 0.82rem !important;
+}
+
+.timeline-card--grad strong {
+  color: var(--primary);
+}
+
 /* ── Hero ───────────────────────────────────────────────────── */
 .hero {
   position: relative;

@@ -5,6 +5,32 @@
 
 "use strict";
 
+/* ── 0. Graduation Banner ───────────────────────────────────── */
+(function initGradBanner() {
+  const banner = document.getElementById("gradBanner");
+  const closeBtn = document.getElementById("gradBannerClose");
+  const hero = document.querySelector(".hero");
+  if (!banner || !closeBtn) return;
+
+  // Offset hero padding to account for banner height
+  function adjustHero() {
+    if (!banner.classList.contains("hidden")) {
+      const h = banner.offsetHeight;
+      if (hero) hero.style.paddingTop = (120 + h) + "px";
+    } else {
+      if (hero) hero.style.paddingTop = "";
+    }
+  }
+
+  adjustHero();
+  window.addEventListener("resize", adjustHero);
+
+  closeBtn.addEventListener("click", function () {
+    banner.classList.add("hidden");
+    if (hero) hero.style.paddingTop = "";
+  });
+})();
+
 /* ── 1. Navbar scroll effect ────────────────────────────────── */
 (function initNavbarScroll() {
   const navbar = document.getElementById("navbar");
